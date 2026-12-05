@@ -1,0 +1,10 @@
+marlin-config-diff: golden/edge/old/Configuration.h -> golden/edge/new/Configuration.h
+
+Configuration.h  changed 1  enabled 0  disabled 0  added 0  removed 0  moved 0
+
+CHANGED   Configuration.h:20  TEMP_SENSOR_0  1 -> 5
+
+RISKS (3)
+WARNING   PARSE001  [new] #if has no #endif: !(defined(DEMO_PANEL))  (Configuration.h:52)
+WARNING   RISK011   TEMP_SENSOR_0 changed 1 -> 5; re-check PID and protection values  (Configuration.h:20)
+INFO      PARSE002  [new] duplicate define TEMP_SENSOR_0 (first at line 18); last one wins  (Configuration.h:20)

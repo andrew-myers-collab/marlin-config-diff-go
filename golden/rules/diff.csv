@@ -1,0 +1,29 @@
+status,file,line,name,guard,old_state,old_value,new_state,new_value
+CHANGED,Configuration.h,3,MOTHERBOARD,,on,BOARD_DEMO_ONE,on,BOARD_DEMO_TWO
+CHANGED,Configuration.h,5,TEMP_SENSOR_0,,on,1,on,5
+CHANGED,Configuration.h,7,TEMP_SENSOR_BED,,on,1,on,0
+CHANGED,Configuration.h,8,TEMP_SENSOR_CHAMBER,,on,0,on,3
+DISABLED,Configuration.h,9,THERMAL_PROTECTION_HOTENDS,,on,,off,
+DISABLED,Configuration.h,10,THERMAL_PROTECTION_CHAMBER,,on,,off,
+CHANGED,Configuration.h,11,HEATER_0_MINTEMP,,on,5,on,-1
+CHANGED,Configuration.h,12,HEATER_1_MAXTEMP,,on,0x113,on,300.0
+CHANGED,Configuration.h,14,CHAMBER_MAXTEMP,,on,(BED_MAXTEMP - 50),on,(BED_MAXTEMP - 40)
+CHANGED,Configuration.h,15,HOTEND_OVERSHOOT,,on,15,on,20
+CHANGED,Configuration.h,16,DEFAULT_MAX_FEEDRATE,,on,"{300,300,5,25}",on,"{300,300,5.0,30}"
+REMOVED,Configuration.h,16,PREVENT_LENGTHY_EXTRUDE,,on,,,
+CHANGED,Configuration.h,17,DEFAULT_MAX_ACCELERATION,,on,"{3000,3000,100}",on,"{3000,3000,100,500}"
+ADDED,Configuration.h,18,DEMO_ONLY_NEW,,,,on,1
+REMOVED,Configuration.h,19,DEMO_ONLY_OLD,,on,1,,
+ENABLED,Configuration.h,19,DEMO_TURN_ON,,off,,on,
+DISABLED,Configuration.h,21,DEMO_UNDEF_ME,,on,3,off,3
+CHANGED,Configuration.h,26,DEMO_GUARDED,!(defined(DEMO_PANEL)) && defined(DEMO_OTHER),on,2,on,5
+CHANGED,Configuration.h,29,DEMO_CLAMP,,on,(v)((v)< 0 ? 0 :(v)),on,(v)((v)< 1 ? 1 :(v))
+ADDED,Configuration.h,30,DEMO_ARR,,,,on,"{1,2}"
+ADDED,Configuration.h,33,DEMO_LABEL,,,,on,"""café | demo"""
+CHANGED,Configuration_adv.h,1,CONFIGURATION_ADV_H_VERSION,,on,02010300,on,02010208
+MOVED,Configuration_adv.h,2,DEMO_MOVE_SAME,,on,4,on,4
+CHANGED,Configuration_adv.h,3,WATCH_BED_TEMP_INCREASE,,on,2,on,1
+CHANGED,Configuration_adv.h,4,BED_MINTEMP,,on,5,on,0
+CHANGED,Configuration_adv.h,5,BAUDRATE,,on,250000,on,115200
+CHANGED,Configuration_adv.h,7,DEMO_RATE,,on,0.5f,on,0.25
+CHANGED,Configuration_adv.h,8,DEMO_MOVE_ME,,on,10,on,12

@@ -1,0 +1,2 @@
+status,file,line,name,guard,old_state,old_value,new_state,new_value
+CHANGED,Configuration.h,20,TEMP_SENSOR_0,,on,1,on,5

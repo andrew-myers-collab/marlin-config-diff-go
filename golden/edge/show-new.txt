@@ -1,0 +1,31 @@
+Configuration.h:5   CONFIGURATION_H_VERSION      on   02010300
+Configuration.h:8   MOTHERBOARD                  on   BOARD_DEMO_ONE
+Configuration.h:9   SERIAL_PORT                  on   0
+Configuration.h:10  BAUDRATE                     on   250000
+Configuration.h:11  CUSTOM_MACHINE_NAME          off  "DEMO Printer"
+Configuration.h:19  TEMP_SENSOR_BED              on   1
+Configuration.h:20  TEMP_SENSOR_0                on   5
+Configuration.h:21  TEMP_SENSOR_CHAMBER          on   0
+Configuration.h:22  HEATER_0_MINTEMP             on   5
+Configuration.h:23  BED_MINTEMP                  on   5
+Configuration.h:24  HEATER_0_MAXTEMP             on   275
+Configuration.h:25  BED_MAXTEMP                  on   150
+Configuration.h:26  HOTEND_OVERSHOOT             on   15
+Configuration.h:27  BED_OVERSHOOT                on   10
+Configuration.h:30  THERMAL_PROTECTION_HOTENDS   on
+Configuration.h:31  THERMAL_PROTECTION_BED       on
+Configuration.h:32  THERMAL_PROTECTION_CHAMBER   on
+Configuration.h:33  PREVENT_COLD_EXTRUSION       on
+Configuration.h:34  EXTRUDE_MINTEMP              on   170
+Configuration.h:35  PREVENT_LENGTHY_EXTRUDE      on
+Configuration.h:36  MIN_SOFTWARE_ENDSTOPS        on
+Configuration.h:37  MAX_SOFTWARE_ENDSTOPS        on
+Configuration.h:40  DEFAULT_AXIS_STEPS_PER_UNIT  on   {80,80,400,500}
+Configuration.h:41  DEFAULT_MAX_FEEDRATE         on   {300,300,5,25}
+Configuration.h:42  DEFAULT_MAX_ACCELERATION     on   {3000,3000,100,10000}
+Configuration.h:43  X_BED_SIZE                   on   200
+Configuration.h:44  Y_BED_SIZE                   on   200
+Configuration.h:45  DEMO_TRAVEL_LIMITS           on   {220,220,250}
+Configuration.h:49  DEMO_CLAMP                   on   (v)((v)< 0 ? 0 :(v))
+Configuration.h:53  LCD_LANGUAGE                 on   en  [if defined(DEMO_PANEL)]
+Configuration.h:55  LCD_LANGUAGE                 on   de  [if !(defined(DEMO_PANEL))]

@@ -1,0 +1,10 @@
+status,file,line,name,guard,old_state,old_value,new_state,new_value
+CHANGED,Configuration.h,23,HEATER_0_MAXTEMP,,on,275,on,315
+DISABLED,Configuration.h,30,THERMAL_PROTECTION_BED,,on,,off,
+DISABLED,Configuration.h,32,PREVENT_COLD_EXTRUSION,,on,,off,
+CHANGED,Configuration.h,33,EXTRUDE_MINTEMP,,on,170,on,140
+DISABLED,Configuration.h,36,MAX_SOFTWARE_ENDSTOPS,,on,,off,
+MOVED,Configuration.h,39,BLOCK_BUFFER_SIZE,,on,16,on,16
+CHANGED,Configuration_adv.h,5,CONFIGURATION_ADV_H_VERSION,,on,02010300,on,02010208
+CHANGED,Configuration_adv.h,9,THERMAL_PROTECTION_PERIOD,ENABLED(THERMAL_PROTECTION_HOTENDS),on,40,on,120
+CHANGED,Configuration_adv.h,12,WATCH_TEMP_INCREASE,ENABLED(THERMAL_PROTECTION_HOTENDS),on,2,on,1

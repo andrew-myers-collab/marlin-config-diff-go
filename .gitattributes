@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# CRLF line ends on purpose: the parser must read them.
+samples/printer-b/Configuration_adv.h -text
+golden/defects/new/Configuration_adv.h -text

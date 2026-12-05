@@ -1,0 +1,4 @@
+id,severity,name,message,file,line
+PARSE001,warning,,[new] #if has no #endif: !(defined(DEMO_PANEL)),Configuration.h,52
+RISK011,warning,TEMP_SENSOR_0,TEMP_SENSOR_0 changed 1 -> 5; re-check PID and protection values,Configuration.h,20
+PARSE002,info,,[new] duplicate define TEMP_SENSOR_0 (first at line 18); last one wins,Configuration.h,20

@@ -1,0 +1,3 @@
+id,severity,name,message,file,line
+RISK014,info,DEFAULT_AXIS_STEPS_PER_UNIT,DEFAULT_AXIS_STEPS_PER_UNIT changed: [3] 500 -> 93,Configuration.h,39
+RISK015,info,BAUDRATE,BAUDRATE changed: 250000 -> 115200,Configuration.h,10

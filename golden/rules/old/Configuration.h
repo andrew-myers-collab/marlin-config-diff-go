@@ -1,0 +1,30 @@
+/* Synthetic rule test input for the Go port. Written from zero. */
+#define CONFIGURATION_H_VERSION 02010300
+#define MOTHERBOARD BOARD_DEMO_ONE
+#define SERIAL_PORT 0
+#define TEMP_SENSOR_0 1
+#define TEMP_SENSOR_1 1
+#define TEMP_SENSOR_BED 1
+#define TEMP_SENSOR_CHAMBER 0
+#define THERMAL_PROTECTION_HOTENDS
+#define THERMAL_PROTECTION_CHAMBER
+#define HEATER_0_MINTEMP 5
+#define HEATER_1_MAXTEMP 0x113
+#define BED_MAXTEMP 150
+#define CHAMBER_MAXTEMP (BED_MAXTEMP - 50)
+#define HOTEND_OVERSHOOT 15
+#define PREVENT_LENGTHY_EXTRUDE
+#define DEFAULT_MAX_FEEDRATE { 300, 300, 5, 25 }
+#define DEFAULT_MAX_ACCELERATION { 3000, 3000, 100 }
+#define DEMO_ONLY_OLD 1
+//#define DEMO_TURN_ON
+#define DEMO_SAME_FLOAT 2
+#define DEMO_UNDEF_ME 3
+#ifdef DEMO_PANEL
+  #define DEMO_GUARDED 1
+#elifdef DEMO_OTHER
+  #define DEMO_GUARDED 2
+#endif
+//#define DEMO_OFF_VALUE 1
+#define DEMO_CLAMP(v) ((v) < 0 ? 0 : (v))
+#define DEMO_MOVE_SAME 4

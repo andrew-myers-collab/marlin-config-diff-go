@@ -1,0 +1,31 @@
+{
+  "old": "golden/clean/old",
+  "new": "golden/clean/new",
+  "summary": {
+    "ADDED": 0,
+    "REMOVED": 0,
+    "MOVED": 0,
+    "ENABLED": 1,
+    "DISABLED": 0,
+    "CHANGED": 4,
+    "UNCHANGED": 58
+  },
+  "risks": [
+    {
+      "id": "RISK014",
+      "severity": "info",
+      "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+      "message": "DEFAULT_AXIS_STEPS_PER_UNIT changed: [3] 500 -> 93",
+      "file": "Configuration.h",
+      "line": 39
+    },
+    {
+      "id": "RISK015",
+      "severity": "info",
+      "name": "BAUDRATE",
+      "message": "BAUDRATE changed: 250000 -> 115200",
+      "file": "Configuration.h",
+      "line": 10
+    }
+  ]
+}

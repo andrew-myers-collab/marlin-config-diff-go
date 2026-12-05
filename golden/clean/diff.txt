@@ -1,0 +1,14 @@
+marlin-config-diff: golden/clean/old -> golden/clean/new
+
+Configuration.h  changed 4  enabled 1  disabled 0  added 0  removed 0  moved 0
+Configuration_adv.h  changed 0  enabled 0  disabled 0  added 0  removed 0  moved 0
+
+CHANGED   Configuration.h:10  BAUDRATE                     250000 -> 115200
+ENABLED   Configuration.h:11  CUSTOM_MACHINE_NAME          off "DEMO Printer" -> on "DEMO Printer"
+CHANGED   Configuration.h:39  DEFAULT_AXIS_STEPS_PER_UNIT  {80,80,400,500} -> {80,80,400,93}
+CHANGED   Configuration.h:42  X_BED_SIZE                   200 -> 220
+CHANGED   Configuration.h:43  Y_BED_SIZE                   200 -> 220
+
+RISKS (2)
+INFO      RISK014   DEFAULT_AXIS_STEPS_PER_UNIT changed: [3] 500 -> 93  (Configuration.h:39)
+INFO      RISK015   BAUDRATE changed: 250000 -> 115200  (Configuration.h:10)

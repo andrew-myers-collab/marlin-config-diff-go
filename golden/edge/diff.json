@@ -1,0 +1,67 @@
+{
+  "old": "golden/edge/old/Configuration.h",
+  "new": "golden/edge/new/Configuration.h",
+  "summary": {
+    "ADDED": 0,
+    "REMOVED": 0,
+    "MOVED": 0,
+    "ENABLED": 0,
+    "DISABLED": 0,
+    "CHANGED": 1,
+    "UNCHANGED": 30
+  },
+  "changes": [
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 20,
+      "name": "TEMP_SENSOR_0",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 18,
+        "name": "TEMP_SENSOR_0",
+        "state": "on",
+        "value": "1",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 20,
+        "name": "TEMP_SENSOR_0",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      }
+    }
+  ],
+  "risks": [
+    {
+      "id": "PARSE001",
+      "severity": "warning",
+      "name": "",
+      "message": "[new] #if has no #endif: !(defined(DEMO_PANEL))",
+      "file": "Configuration.h",
+      "line": 52
+    },
+    {
+      "id": "RISK011",
+      "severity": "warning",
+      "name": "TEMP_SENSOR_0",
+      "message": "TEMP_SENSOR_0 changed 1 -> 5; re-check PID and protection values",
+      "file": "Configuration.h",
+      "line": 20
+    },
+    {
+      "id": "PARSE002",
+      "severity": "info",
+      "name": "",
+      "message": "[new] duplicate define TEMP_SENSOR_0 (first at line 18); last one wins",
+      "file": "Configuration.h",
+      "line": 20
+    }
+  ]
+}

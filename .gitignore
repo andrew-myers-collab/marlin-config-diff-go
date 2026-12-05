@@ -1,0 +1,10 @@
+# Go build output
+/marlin-config-diff-go
+/marlin-config-diff-go.exe
+*.exe
+*.test
+*.wasm
+*.out
+demo-output.txt
+.idea/
+.vscode/

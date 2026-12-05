@@ -1,0 +1,299 @@
+[
+  {
+    "file": "Configuration.h",
+    "line": 2,
+    "name": "CONFIGURATION_H_VERSION",
+    "state": "on",
+    "value": "02010300",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 3,
+    "name": "MOTHERBOARD",
+    "state": "on",
+    "value": "BOARD_DEMO_TWO",
+    "kind": "expr",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 4,
+    "name": "SERIAL_PORT",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 5,
+    "name": "TEMP_SENSOR_0",
+    "state": "on",
+    "value": "5",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 6,
+    "name": "TEMP_SENSOR_1",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 7,
+    "name": "TEMP_SENSOR_BED",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 8,
+    "name": "TEMP_SENSOR_CHAMBER",
+    "state": "on",
+    "value": "3",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 9,
+    "name": "THERMAL_PROTECTION_HOTENDS",
+    "state": "off",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 10,
+    "name": "THERMAL_PROTECTION_CHAMBER",
+    "state": "off",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 11,
+    "name": "HEATER_0_MINTEMP",
+    "state": "on",
+    "value": "-1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 12,
+    "name": "HEATER_1_MAXTEMP",
+    "state": "on",
+    "value": "300.0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 13,
+    "name": "BED_MAXTEMP",
+    "state": "on",
+    "value": "150.0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 14,
+    "name": "CHAMBER_MAXTEMP",
+    "state": "on",
+    "value": "(BED_MAXTEMP - 40)",
+    "kind": "expr",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 15,
+    "name": "HOTEND_OVERSHOOT",
+    "state": "on",
+    "value": "20",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 16,
+    "name": "DEFAULT_MAX_FEEDRATE",
+    "state": "on",
+    "value": "{300,300,5.0,30}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 17,
+    "name": "DEFAULT_MAX_ACCELERATION",
+    "state": "on",
+    "value": "{3000,3000,100,500}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 18,
+    "name": "DEMO_ONLY_NEW",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 19,
+    "name": "DEMO_TURN_ON",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 20,
+    "name": "DEMO_SAME_FLOAT",
+    "state": "on",
+    "value": "2.0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 21,
+    "name": "DEMO_UNDEF_ME",
+    "state": "off",
+    "value": "3",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 24,
+    "name": "DEMO_GUARDED",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": "defined(DEMO_PANEL)"
+  },
+  {
+    "file": "Configuration.h",
+    "line": 26,
+    "name": "DEMO_GUARDED",
+    "state": "on",
+    "value": "5",
+    "kind": "number",
+    "guard": "!(defined(DEMO_PANEL)) && defined(DEMO_OTHER)"
+  },
+  {
+    "file": "Configuration.h",
+    "line": 28,
+    "name": "DEMO_OFF_VALUE",
+    "state": "off",
+    "value": "2",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 29,
+    "name": "DEMO_CLAMP",
+    "state": "on",
+    "value": "(v)((v)< 1 ? 1 :(v))",
+    "kind": "macro",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 30,
+    "name": "DEMO_ARR",
+    "state": "on",
+    "value": "{1,2}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 33,
+    "name": "DEMO_LABEL",
+    "state": "on",
+    "value": "\"café | demo\"",
+    "kind": "string",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 1,
+    "name": "CONFIGURATION_ADV_H_VERSION",
+    "state": "on",
+    "value": "02010208",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 2,
+    "name": "DEMO_MOVE_SAME",
+    "state": "on",
+    "value": "4",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 3,
+    "name": "WATCH_BED_TEMP_INCREASE",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 4,
+    "name": "BED_MINTEMP",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 5,
+    "name": "BAUDRATE",
+    "state": "on",
+    "value": "115200",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 7,
+    "name": "DEMO_RATE",
+    "state": "on",
+    "value": "0.25",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 8,
+    "name": "DEMO_MOVE_ME",
+    "state": "on",
+    "value": "12",
+    "kind": "number",
+    "guard": ""
+  }
+]

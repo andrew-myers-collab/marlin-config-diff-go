@@ -1,0 +1,569 @@
+[
+  {
+    "file": "Configuration.h",
+    "line": 5,
+    "name": "CONFIGURATION_H_VERSION",
+    "state": "on",
+    "value": "02010300",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 8,
+    "name": "MOTHERBOARD",
+    "state": "on",
+    "value": "BOARD_DEMO_ONE",
+    "kind": "expr",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 9,
+    "name": "SERIAL_PORT",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 10,
+    "name": "BAUDRATE",
+    "state": "on",
+    "value": "115200",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 11,
+    "name": "CUSTOM_MACHINE_NAME",
+    "state": "on",
+    "value": "\"DEMO Printer\"",
+    "kind": "string",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 18,
+    "name": "TEMP_SENSOR_0",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 19,
+    "name": "TEMP_SENSOR_BED",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 20,
+    "name": "TEMP_SENSOR_CHAMBER",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 21,
+    "name": "HEATER_0_MINTEMP",
+    "state": "on",
+    "value": "5",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 22,
+    "name": "BED_MINTEMP",
+    "state": "on",
+    "value": "5",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 23,
+    "name": "HEATER_0_MAXTEMP",
+    "state": "on",
+    "value": "275",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 24,
+    "name": "BED_MAXTEMP",
+    "state": "on",
+    "value": "150",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 25,
+    "name": "HOTEND_OVERSHOOT",
+    "state": "on",
+    "value": "15",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 26,
+    "name": "BED_OVERSHOOT",
+    "state": "on",
+    "value": "10",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 29,
+    "name": "THERMAL_PROTECTION_HOTENDS",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 30,
+    "name": "THERMAL_PROTECTION_BED",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 31,
+    "name": "THERMAL_PROTECTION_CHAMBER",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 32,
+    "name": "PREVENT_COLD_EXTRUSION",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 33,
+    "name": "EXTRUDE_MINTEMP",
+    "state": "on",
+    "value": "170",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 34,
+    "name": "PREVENT_LENGTHY_EXTRUDE",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 35,
+    "name": "MIN_SOFTWARE_ENDSTOPS",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 36,
+    "name": "MAX_SOFTWARE_ENDSTOPS",
+    "state": "on",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 39,
+    "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+    "state": "on",
+    "value": "{80,80,400,93}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 40,
+    "name": "DEFAULT_MAX_FEEDRATE",
+    "state": "on",
+    "value": "{300,300,5,25}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 41,
+    "name": "DEFAULT_MAX_ACCELERATION",
+    "state": "on",
+    "value": "{3000,3000,100,10000}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 42,
+    "name": "X_BED_SIZE",
+    "state": "on",
+    "value": "220",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 43,
+    "name": "Y_BED_SIZE",
+    "state": "on",
+    "value": "220",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 44,
+    "name": "DEMO_TRAVEL_LIMITS",
+    "state": "on",
+    "value": "{220,220,250}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 48,
+    "name": "DEMO_CLAMP",
+    "state": "on",
+    "value": "(v)((v)< 0 ? 0 :(v))",
+    "kind": "macro",
+    "guard": ""
+  },
+  {
+    "file": "Configuration.h",
+    "line": 52,
+    "name": "LCD_LANGUAGE",
+    "state": "on",
+    "value": "en",
+    "kind": "expr",
+    "guard": "defined(DEMO_PANEL)"
+  },
+  {
+    "file": "Configuration.h",
+    "line": 54,
+    "name": "LCD_LANGUAGE",
+    "state": "on",
+    "value": "de",
+    "kind": "expr",
+    "guard": "!(defined(DEMO_PANEL))"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 5,
+    "name": "CONFIGURATION_ADV_H_VERSION",
+    "state": "on",
+    "value": "02010300",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 9,
+    "name": "THERMAL_PROTECTION_PERIOD",
+    "state": "on",
+    "value": "40",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 10,
+    "name": "THERMAL_PROTECTION_HYSTERESIS",
+    "state": "on",
+    "value": "4",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 11,
+    "name": "WATCH_TEMP_PERIOD",
+    "state": "on",
+    "value": "40",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 12,
+    "name": "WATCH_TEMP_INCREASE",
+    "state": "on",
+    "value": "2",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 16,
+    "name": "THERMAL_PROTECTION_BED_PERIOD",
+    "state": "on",
+    "value": "20",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_BED)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 17,
+    "name": "THERMAL_PROTECTION_BED_HYSTERESIS",
+    "state": "on",
+    "value": "2",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_BED)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 18,
+    "name": "WATCH_BED_TEMP_PERIOD",
+    "state": "on",
+    "value": "60",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_BED)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 19,
+    "name": "WATCH_BED_TEMP_INCREASE",
+    "state": "on",
+    "value": "2",
+    "kind": "number",
+    "guard": "ENABLED(THERMAL_PROTECTION_BED)"
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 23,
+    "name": "BLOCK_BUFFER_SIZE",
+    "state": "on",
+    "value": "16",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 24,
+    "name": "DEFAULT_MINIMUMFEEDRATE",
+    "state": "on",
+    "value": "0.0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 25,
+    "name": "DEFAULT_MINTRAVELFEEDRATE",
+    "state": "on",
+    "value": "0.0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 26,
+    "name": "MINIMUM_PLANNER_SPEED",
+    "state": "on",
+    "value": "0.05f",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 29,
+    "name": "EXTRUDE_MAXLENGTH",
+    "state": "on",
+    "value": "200",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 30,
+    "name": "DEMO_RETRACT_LENGTH",
+    "state": "on",
+    "value": "2",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 33,
+    "name": "MAX_CMD_SIZE",
+    "state": "on",
+    "value": "96",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 34,
+    "name": "BUFSIZE",
+    "state": "on",
+    "value": "4",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 35,
+    "name": "TX_BUFFER_SIZE",
+    "state": "on",
+    "value": "0",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 38,
+    "name": "FAN_KICKSTART_TIME",
+    "state": "on",
+    "value": "100",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 39,
+    "name": "FAN_MIN_PWM",
+    "state": "on",
+    "value": "50",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 40,
+    "name": "DEMO_FAN_SPEED_ARRAY",
+    "state": "on",
+    "value": "{0,128,255}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 41,
+    "name": "TEMP_RESIDENCY_TIME",
+    "state": "on",
+    "value": "10",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 42,
+    "name": "TEMP_WINDOW",
+    "state": "on",
+    "value": "1",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 43,
+    "name": "TEMP_HYSTERESIS",
+    "state": "on",
+    "value": "3",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 44,
+    "name": "DEMO_RUNOUT_DISTANCE",
+    "state": "on",
+    "value": "7.5",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 45,
+    "name": "DEMO_NOTE",
+    "state": "on",
+    "value": "\"url http://demo.invalid // not a comment\"",
+    "kind": "string",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 46,
+    "name": "DEMO_REPORT_TEMP",
+    "state": "off",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 47,
+    "name": "DEMO_REPORT_PERIOD",
+    "state": "off",
+    "value": "4",
+    "kind": "number",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 50,
+    "name": "DEMO_MOTOR_CURRENT_ARRAY",
+    "state": "on",
+    "value": "{800,800,800,800}",
+    "kind": "array",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 51,
+    "name": "DEMO_NAME",
+    "state": "on",
+    "value": "\"demo advanced\"",
+    "kind": "string",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 52,
+    "name": "DEMO_EXTRA_FEATURE",
+    "state": "off",
+    "value": "",
+    "kind": "flag",
+    "guard": ""
+  },
+  {
+    "file": "Configuration_adv.h",
+    "line": 53,
+    "name": "DEMO_EXTRA_LEVEL",
+    "state": "off",
+    "value": "3",
+    "kind": "number",
+    "guard": ""
+  }
+]

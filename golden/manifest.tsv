@@ -1,0 +1,53 @@
+golden/clean/diff.txt	0	diff golden/clean/old golden/clean/new
+golden/clean/diff.json	0	diff golden/clean/old golden/clean/new --format json
+golden/clean/diff.md	0	diff golden/clean/old golden/clean/new --format md
+golden/clean/diff.csv	0	diff golden/clean/old golden/clean/new --format csv
+golden/clean/diff-all.json	0	diff golden/clean/old golden/clean/new --show all --format json --fail-on none
+golden/clean/risks.txt	0	risks golden/clean/old golden/clean/new
+golden/clean/risks.json	0	risks golden/clean/old golden/clean/new --format json --fail-on warning
+golden/clean/risks.md	0	risks golden/clean/old golden/clean/new --format md
+golden/clean/risks.csv	1	risks golden/clean/old golden/clean/new --format csv --fail-on info
+golden/clean/show-new.txt	0	show golden/clean/new
+golden/clean/show-new.json	0	show golden/clean/new --format json
+golden/clean/show-new-on.csv	0	show golden/clean/new --enabled-only --format csv
+golden/clean/version-new.txt	0	version golden/clean/new
+golden/defects/diff.txt	1	diff golden/defects/old golden/defects/new
+golden/defects/diff.json	1	diff golden/defects/old golden/defects/new --format json
+golden/defects/diff.md	1	diff golden/defects/old golden/defects/new --format md
+golden/defects/diff.csv	1	diff golden/defects/old golden/defects/new --format csv
+golden/defects/diff-all.json	0	diff golden/defects/old golden/defects/new --show all --format json --fail-on none
+golden/defects/risks.txt	1	risks golden/defects/old golden/defects/new
+golden/defects/risks.json	1	risks golden/defects/old golden/defects/new --format json --fail-on warning
+golden/defects/risks.md	1	risks golden/defects/old golden/defects/new --format md
+golden/defects/risks.csv	1	risks golden/defects/old golden/defects/new --format csv --fail-on info
+golden/defects/show-new.txt	0	show golden/defects/new
+golden/defects/show-new.json	0	show golden/defects/new --format json
+golden/defects/show-new-on.csv	0	show golden/defects/new --enabled-only --format csv
+golden/defects/version-new.txt	0	version golden/defects/new
+golden/edge/diff.txt	0	diff golden/edge/old/Configuration.h golden/edge/new/Configuration.h
+golden/edge/diff.json	0	diff golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format json
+golden/edge/diff.md	0	diff golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format md
+golden/edge/diff.csv	0	diff golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format csv
+golden/edge/diff-all.json	0	diff golden/edge/old/Configuration.h golden/edge/new/Configuration.h --show all --format json --fail-on none
+golden/edge/risks.txt	0	risks golden/edge/old/Configuration.h golden/edge/new/Configuration.h
+golden/edge/risks.json	1	risks golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format json --fail-on warning
+golden/edge/risks.md	0	risks golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format md
+golden/edge/risks.csv	1	risks golden/edge/old/Configuration.h golden/edge/new/Configuration.h --format csv --fail-on info
+golden/edge/show-new.txt	0	show golden/edge/new/Configuration.h
+golden/edge/show-new.json	0	show golden/edge/new/Configuration.h --format json
+golden/edge/show-new-on.csv	0	show golden/edge/new/Configuration.h --enabled-only --format csv
+golden/edge/version-new.txt	0	version golden/edge/new/Configuration.h
+golden/rules/diff.txt	1	diff golden/rules/old golden/rules/new
+golden/rules/diff.json	1	diff golden/rules/old golden/rules/new --format json
+golden/rules/diff.md	1	diff golden/rules/old golden/rules/new --format md
+golden/rules/diff.csv	1	diff golden/rules/old golden/rules/new --format csv
+golden/rules/diff-all.json	0	diff golden/rules/old golden/rules/new --show all --format json --fail-on none
+golden/rules/risks.txt	1	risks golden/rules/old golden/rules/new
+golden/rules/risks.json	1	risks golden/rules/old golden/rules/new --format json --fail-on warning
+golden/rules/risks.md	1	risks golden/rules/old golden/rules/new --format md
+golden/rules/risks.csv	1	risks golden/rules/old golden/rules/new --format csv --fail-on info
+golden/rules/show-new.txt	0	show golden/rules/new
+golden/rules/show-new.json	0	show golden/rules/new --format json
+golden/rules/show-new-on.csv	0	show golden/rules/new --enabled-only --format csv
+golden/rules/version-new.txt	0	version golden/rules/new
+golden/defects/show-grep.txt	0	show golden/defects/old --grep ^THERMAL_

@@ -1,0 +1,163 @@
+{
+  "old": "golden/clean/old",
+  "new": "golden/clean/new",
+  "summary": {
+    "ADDED": 0,
+    "REMOVED": 0,
+    "MOVED": 0,
+    "ENABLED": 1,
+    "DISABLED": 0,
+    "CHANGED": 4,
+    "UNCHANGED": 58
+  },
+  "changes": [
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 10,
+      "name": "BAUDRATE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 10,
+        "name": "BAUDRATE",
+        "state": "on",
+        "value": "250000",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 10,
+        "name": "BAUDRATE",
+        "state": "on",
+        "value": "115200",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "ENABLED",
+      "file": "Configuration.h",
+      "line": 11,
+      "name": "CUSTOM_MACHINE_NAME",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 11,
+        "name": "CUSTOM_MACHINE_NAME",
+        "state": "off",
+        "value": "\"DEMO Printer\"",
+        "kind": "string",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 11,
+        "name": "CUSTOM_MACHINE_NAME",
+        "state": "on",
+        "value": "\"DEMO Printer\"",
+        "kind": "string",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 39,
+      "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 39,
+        "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+        "state": "on",
+        "value": "{80,80,400,500}",
+        "kind": "array",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 39,
+        "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+        "state": "on",
+        "value": "{80,80,400,93}",
+        "kind": "array",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 42,
+      "name": "X_BED_SIZE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 42,
+        "name": "X_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 42,
+        "name": "X_BED_SIZE",
+        "state": "on",
+        "value": "220",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 43,
+      "name": "Y_BED_SIZE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 43,
+        "name": "Y_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 43,
+        "name": "Y_BED_SIZE",
+        "state": "on",
+        "value": "220",
+        "kind": "number",
+        "guard": ""
+      }
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK014",
+      "severity": "info",
+      "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+      "message": "DEFAULT_AXIS_STEPS_PER_UNIT changed: [3] 500 -> 93",
+      "file": "Configuration.h",
+      "line": 39
+    },
+    {
+      "id": "RISK015",
+      "severity": "info",
+      "name": "BAUDRATE",
+      "message": "BAUDRATE changed: 250000 -> 115200",
+      "file": "Configuration.h",
+      "line": 10
+    }
+  ]
+}

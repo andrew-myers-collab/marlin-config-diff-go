@@ -1,0 +1,6 @@
+status,file,line,name,guard,old_state,old_value,new_state,new_value
+CHANGED,Configuration.h,10,BAUDRATE,,on,250000,on,115200
+ENABLED,Configuration.h,11,CUSTOM_MACHINE_NAME,,off,"""DEMO Printer""",on,"""DEMO Printer"""
+CHANGED,Configuration.h,39,DEFAULT_AXIS_STEPS_PER_UNIT,,on,"{80,80,400,500}",on,"{80,80,400,93}"
+CHANGED,Configuration.h,42,X_BED_SIZE,,on,200,on,220
+CHANGED,Configuration.h,43,Y_BED_SIZE,,on,200,on,220

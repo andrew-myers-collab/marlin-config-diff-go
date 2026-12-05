@@ -1,0 +1,847 @@
+{
+  "old": "golden/edge/old/Configuration.h",
+  "new": "golden/edge/new/Configuration.h",
+  "summary": {
+    "ADDED": 0,
+    "REMOVED": 0,
+    "MOVED": 0,
+    "ENABLED": 0,
+    "DISABLED": 0,
+    "CHANGED": 1,
+    "UNCHANGED": 30
+  },
+  "changes": [
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 5,
+      "name": "CONFIGURATION_H_VERSION",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 5,
+        "name": "CONFIGURATION_H_VERSION",
+        "state": "on",
+        "value": "02010300",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 5,
+        "name": "CONFIGURATION_H_VERSION",
+        "state": "on",
+        "value": "02010300",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 8,
+      "name": "MOTHERBOARD",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 8,
+        "name": "MOTHERBOARD",
+        "state": "on",
+        "value": "BOARD_DEMO_ONE",
+        "kind": "expr",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 8,
+        "name": "MOTHERBOARD",
+        "state": "on",
+        "value": "BOARD_DEMO_ONE",
+        "kind": "expr",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 9,
+      "name": "SERIAL_PORT",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 9,
+        "name": "SERIAL_PORT",
+        "state": "on",
+        "value": "0",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 9,
+        "name": "SERIAL_PORT",
+        "state": "on",
+        "value": "0",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 10,
+      "name": "BAUDRATE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 10,
+        "name": "BAUDRATE",
+        "state": "on",
+        "value": "250000",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 10,
+        "name": "BAUDRATE",
+        "state": "on",
+        "value": "250000",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 11,
+      "name": "CUSTOM_MACHINE_NAME",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 11,
+        "name": "CUSTOM_MACHINE_NAME",
+        "state": "off",
+        "value": "\"DEMO Printer\"",
+        "kind": "string",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 11,
+        "name": "CUSTOM_MACHINE_NAME",
+        "state": "off",
+        "value": "\"DEMO Printer\"",
+        "kind": "string",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 19,
+      "name": "TEMP_SENSOR_BED",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 19,
+        "name": "TEMP_SENSOR_BED",
+        "state": "on",
+        "value": "1",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 19,
+        "name": "TEMP_SENSOR_BED",
+        "state": "on",
+        "value": "1",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 20,
+      "name": "TEMP_SENSOR_0",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 18,
+        "name": "TEMP_SENSOR_0",
+        "state": "on",
+        "value": "1",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 20,
+        "name": "TEMP_SENSOR_0",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 21,
+      "name": "TEMP_SENSOR_CHAMBER",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 20,
+        "name": "TEMP_SENSOR_CHAMBER",
+        "state": "on",
+        "value": "0",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 21,
+        "name": "TEMP_SENSOR_CHAMBER",
+        "state": "on",
+        "value": "0",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 22,
+      "name": "HEATER_0_MINTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 21,
+        "name": "HEATER_0_MINTEMP",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 22,
+        "name": "HEATER_0_MINTEMP",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 23,
+      "name": "BED_MINTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 22,
+        "name": "BED_MINTEMP",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 23,
+        "name": "BED_MINTEMP",
+        "state": "on",
+        "value": "5",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 24,
+      "name": "HEATER_0_MAXTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 23,
+        "name": "HEATER_0_MAXTEMP",
+        "state": "on",
+        "value": "275",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 24,
+        "name": "HEATER_0_MAXTEMP",
+        "state": "on",
+        "value": "275",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 25,
+      "name": "BED_MAXTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 24,
+        "name": "BED_MAXTEMP",
+        "state": "on",
+        "value": "150",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 25,
+        "name": "BED_MAXTEMP",
+        "state": "on",
+        "value": "150",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 26,
+      "name": "HOTEND_OVERSHOOT",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 25,
+        "name": "HOTEND_OVERSHOOT",
+        "state": "on",
+        "value": "15",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 26,
+        "name": "HOTEND_OVERSHOOT",
+        "state": "on",
+        "value": "15",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 27,
+      "name": "BED_OVERSHOOT",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 26,
+        "name": "BED_OVERSHOOT",
+        "state": "on",
+        "value": "10",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 27,
+        "name": "BED_OVERSHOOT",
+        "state": "on",
+        "value": "10",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 30,
+      "name": "THERMAL_PROTECTION_HOTENDS",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 29,
+        "name": "THERMAL_PROTECTION_HOTENDS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 30,
+        "name": "THERMAL_PROTECTION_HOTENDS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 31,
+      "name": "THERMAL_PROTECTION_BED",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 30,
+        "name": "THERMAL_PROTECTION_BED",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 31,
+        "name": "THERMAL_PROTECTION_BED",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 32,
+      "name": "THERMAL_PROTECTION_CHAMBER",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 31,
+        "name": "THERMAL_PROTECTION_CHAMBER",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 32,
+        "name": "THERMAL_PROTECTION_CHAMBER",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 33,
+      "name": "PREVENT_COLD_EXTRUSION",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 32,
+        "name": "PREVENT_COLD_EXTRUSION",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 33,
+        "name": "PREVENT_COLD_EXTRUSION",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 34,
+      "name": "EXTRUDE_MINTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 33,
+        "name": "EXTRUDE_MINTEMP",
+        "state": "on",
+        "value": "170",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 34,
+        "name": "EXTRUDE_MINTEMP",
+        "state": "on",
+        "value": "170",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 35,
+      "name": "PREVENT_LENGTHY_EXTRUDE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 34,
+        "name": "PREVENT_LENGTHY_EXTRUDE",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 35,
+        "name": "PREVENT_LENGTHY_EXTRUDE",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 36,
+      "name": "MIN_SOFTWARE_ENDSTOPS",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 35,
+        "name": "MIN_SOFTWARE_ENDSTOPS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 36,
+        "name": "MIN_SOFTWARE_ENDSTOPS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 37,
+      "name": "MAX_SOFTWARE_ENDSTOPS",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 36,
+        "name": "MAX_SOFTWARE_ENDSTOPS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 37,
+        "name": "MAX_SOFTWARE_ENDSTOPS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 40,
+      "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 39,
+        "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+        "state": "on",
+        "value": "{80,80,400,500}",
+        "kind": "array",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 40,
+        "name": "DEFAULT_AXIS_STEPS_PER_UNIT",
+        "state": "on",
+        "value": "{80,80,400,500}",
+        "kind": "array",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 41,
+      "name": "DEFAULT_MAX_FEEDRATE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 40,
+        "name": "DEFAULT_MAX_FEEDRATE",
+        "state": "on",
+        "value": "{300,300,5,25}",
+        "kind": "array",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 41,
+        "name": "DEFAULT_MAX_FEEDRATE",
+        "state": "on",
+        "value": "{300,300,5,25}",
+        "kind": "array",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 42,
+      "name": "DEFAULT_MAX_ACCELERATION",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 41,
+        "name": "DEFAULT_MAX_ACCELERATION",
+        "state": "on",
+        "value": "{3000,3000,100,10000}",
+        "kind": "array",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 42,
+        "name": "DEFAULT_MAX_ACCELERATION",
+        "state": "on",
+        "value": "{3000,3000,100,10000}",
+        "kind": "array",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 43,
+      "name": "X_BED_SIZE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 42,
+        "name": "X_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 43,
+        "name": "X_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 44,
+      "name": "Y_BED_SIZE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 43,
+        "name": "Y_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 44,
+        "name": "Y_BED_SIZE",
+        "state": "on",
+        "value": "200",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 45,
+      "name": "DEMO_TRAVEL_LIMITS",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 44,
+        "name": "DEMO_TRAVEL_LIMITS",
+        "state": "on",
+        "value": "{220,220,250}",
+        "kind": "array",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 45,
+        "name": "DEMO_TRAVEL_LIMITS",
+        "state": "on",
+        "value": "{220,220,250}",
+        "kind": "array",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 49,
+      "name": "DEMO_CLAMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 48,
+        "name": "DEMO_CLAMP",
+        "state": "on",
+        "value": "(v)((v)< 0 ? 0 :(v))",
+        "kind": "macro",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 49,
+        "name": "DEMO_CLAMP",
+        "state": "on",
+        "value": "(v)((v)< 0 ? 0 :(v))",
+        "kind": "macro",
+        "guard": ""
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 53,
+      "name": "LCD_LANGUAGE",
+      "guard": "defined(DEMO_PANEL)",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 52,
+        "name": "LCD_LANGUAGE",
+        "state": "on",
+        "value": "en",
+        "kind": "expr",
+        "guard": "defined(DEMO_PANEL)"
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 53,
+        "name": "LCD_LANGUAGE",
+        "state": "on",
+        "value": "en",
+        "kind": "expr",
+        "guard": "defined(DEMO_PANEL)"
+      }
+    },
+    {
+      "status": "UNCHANGED",
+      "file": "Configuration.h",
+      "line": 55,
+      "name": "LCD_LANGUAGE",
+      "guard": "!(defined(DEMO_PANEL))",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 54,
+        "name": "LCD_LANGUAGE",
+        "state": "on",
+        "value": "de",
+        "kind": "expr",
+        "guard": "!(defined(DEMO_PANEL))"
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 55,
+        "name": "LCD_LANGUAGE",
+        "state": "on",
+        "value": "de",
+        "kind": "expr",
+        "guard": "!(defined(DEMO_PANEL))"
+      }
+    }
+  ],
+  "risks": [
+    {
+      "id": "PARSE001",
+      "severity": "warning",
+      "name": "",
+      "message": "[new] #if has no #endif: !(defined(DEMO_PANEL))",
+      "file": "Configuration.h",
+      "line": 52
+    },
+    {
+      "id": "RISK011",
+      "severity": "warning",
+      "name": "TEMP_SENSOR_0",
+      "message": "TEMP_SENSOR_0 changed 1 -> 5; re-check PID and protection values",
+      "file": "Configuration.h",
+      "line": 20
+    },
+    {
+      "id": "PARSE002",
+      "severity": "info",
+      "name": "",
+      "message": "[new] duplicate define TEMP_SENSOR_0 (first at line 18); last one wins",
+      "file": "Configuration.h",
+      "line": 20
+    }
+  ]
+}
